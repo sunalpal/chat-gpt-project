@@ -1,0 +1,23 @@
+:root {
+    /* Light mode colors */
+    --background-color: #f4f4f4;
+    --text-color: #222;
+    --primary-color: #3b82f6;
+    --primary-darker: #2563eb;
+    --form-background: #fff;
+    --border-color: #d1d5db;
+    --input-background: #f3f4f6;
+    --input-text-color: #444;
+    --error-color: #dc3545;
+
+    /* Dark mode colors */
+    --background-color-dark: #18181b;
+    --text-color-dark: #f3f4f6;
+    --primary-color-dark: #3b82f6;
+    --primary-darker-dark: #2563eb;
+    --form-background-dark: #27272a;
+    --border-color-dark: #3f3f46;
+    --input-background-dark: #232326;
+    --input-text-color-dark: #e2e8f0;
+    --error-color-dark: #ff6b6b;
+}
